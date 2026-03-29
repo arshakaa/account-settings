@@ -7,7 +7,7 @@ Small React app: pick an account, edit its settings. **Settings are defined in c
 - React 19, TypeScript, Vite
 - Material UI (MUI)
 - React Hook Form
-- Persistence: `localStorage` per account (key `trivo-account-settings:v1`)
+- Persistence: `localStorage` per account (key `account-settings:v1`)
 
 ## Run locally
 

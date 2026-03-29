@@ -1,6 +1,6 @@
 import type { SettingsFormValues } from '../settings/types';
 
-const STORAGE_KEY = 'trivo-account-settings:v1';
+const STORAGE_KEY = 'account-settings:v1';
 
 type PersistedShape = Record<string, SettingsFormValues>;
 
